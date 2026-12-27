@@ -1,0 +1,8 @@
+{
+  "name": "vpo-labs",
+  "description": "Plic for Claude: your email on this Mac, by VPO Labs.",
+  "owner": { "name": "VPO Labs", "url": "https://vpolabs.com" },
+  "plugins": [
+    { "name": "plic", "source": "./" }
+  ]
+}

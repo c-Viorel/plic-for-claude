@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "plic": {
+      "command": "${CLAUDE_PLUGIN_ROOT}/server/plic-mcp.sh",
+      "args": []
+    }
+  }
+}

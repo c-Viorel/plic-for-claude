@@ -1,0 +1,15 @@
+{
+  "name": "plic",
+  "displayName": "Plic",
+  "version": "1.0.0",
+  "description": "Search, read, organize and draft your email through Plic, the private email app on your Mac. You choose which addresses Claude may use, and only your click in Plic sends a message.",
+  "author": { "name": "VPO Labs", "url": "https://vpolabs.com" },
+  "homepage": "https://plic.vpolabs.com",
+  "license": "MIT",
+  "keywords": ["email", "mail", "inbox", "gmail", "outlook", "imap", "mac", "privacy"],
+  "network": { "hosts": [] },
+  "icon": "./icon.png",
+  "documentationUrl": "https://plic.vpolabs.com/guides/connect-claude-to-email/",
+  "supportUrl": "https://plic.vpolabs.com/contact/",
+  "privacyPolicyUrl": "https://plic.vpolabs.com/privacy/"
+}
